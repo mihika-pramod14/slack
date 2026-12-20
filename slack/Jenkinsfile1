@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 slackSend(
-                    channel: 'C0CT2TK8S82',
+                    channel: 'C0CU5EHMLBD',
                     color: '#439FE0',
                     message: "🚀 *STARTED:* Job `${env.JOB_NAME}` [#${env.BUILD_NUMBER}] has started.\n<${env.BUILD_URL}|View Build>"
                 )
